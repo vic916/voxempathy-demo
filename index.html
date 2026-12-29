@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VoxEmpathy — Audio Samples</title>
+<meta name="description" content="Audio samples for VoxEmpathy: conveying empathy through paralinguistic expression in spoken dialogue.">
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f5f6f8;color:#1b2129;
+ font:15px/1.62 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",
+ Arial,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ -webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px}
+/* ---------------- hero ---------------- */
+.hero{padding:88px 0 44px;text-align:center;
+ background:linear-gradient(180deg,#ffffff 0%,#f5f6f8 100%);
+ border-bottom:1px solid #e6e9ee}
+.hero h1{font-size:31px;line-height:1.32;letter-spacing:-.015em;font-weight:750;
+ margin:0 auto 18px;max-width:820px;color:#0f151c}
+.hero .rule{width:56px;height:3px;border-radius:2px;margin:0 auto 20px;
+ background:linear-gradient(90deg,#5b8def,#b46bd8)}
+.authors{font-size:14.5px;color:#5d6a7a;max-width:760px;margin:0 auto}
+.venue{margin-top:8px;font-size:13px;color:#8b97a6}
+/* ---------------- section ---------------- */
+main{padding:46px 0 24px}
+.sec-title{font-size:23px;font-weight:720;letter-spacing:-.01em;margin:0 0 8px}
+.sec-sub{color:#61707f;font-size:14px;margin:0 0 30px;max-width:720px}
+/* ---------------- case card ---------------- */
+.case{background:#fff;border:1px solid #e6e9ee;border-radius:16px;
+ box-shadow:0 1px 2px rgba(16,24,40,.04),0 8px 24px -12px rgba(16,24,40,.14);
+ margin-bottom:30px;overflow:hidden}
+.case-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+ padding:15px 22px;border-bottom:1px solid #eef1f5}
+.case-no{font-weight:730;font-size:15.5px;letter-spacing:-.01em}
+.case-cap{color:#7d8896;font-size:13px}
+.emo-pill{margin-left:auto;font-size:12.5px;font-weight:680;padding:3px 11px;
+ border-radius:99px;color:var(--emo-fg);background:var(--emo-bg);
+ border:1px solid var(--emo-line);white-space:nowrap}
+/* blocks */
+.block{padding:18px 22px 20px}
+.block + .block{border-top:1px solid #eef1f5}
+.block.input{background:#fafbfc}
+.block-label{font-size:11px;font-weight:760;letter-spacing:.13em;text-transform:uppercase;
+ color:#8b97a6;margin-bottom:12px}
+.ctx{border:1px solid #e6e9ee;background:#fff;border-radius:10px;padding:11px 14px;
+ margin-bottom:14px}
+.lab{display:block;font-size:11px;font-weight:720;letter-spacing:.08em;
+ text-transform:uppercase;color:#95a1af;margin-bottom:5px}
+.ctx p{margin:0;font-size:14px;color:#3c4753}
+/* player */
+.audio-row{display:flex;align-items:center;gap:12px;margin:12px 0}
+.audio-row .nm{flex:0 0 auto;font-size:13.5px;font-weight:620;color:#2b3542;
+ min-width:126px;white-space:nowrap}
+.player{display:flex;align-items:center;gap:11px;flex:1 1 auto;min-width:0}
+.pp{flex:0 0 auto;width:34px;height:34px;border-radius:50%;border:0;cursor:pointer;
+ background:#1b2129;color:#fff;font-size:12px;line-height:1;display:grid;
+ place-items:center;transition:transform .12s ease,background .12s ease}
+.pp:hover{background:#33404f}
+.pp:active{transform:scale(.94)}
+.pp.playing{background:#5b8def}
+.player .track{position:relative;flex:1 1 auto;height:6px;border-radius:99px;
+ background:#e3e7ee;cursor:pointer;min-width:60px}
+.player .fill{position:absolute;inset:0 auto 0 0;width:0;border-radius:99px;
+ background:linear-gradient(90deg,#5b8def,#8f7bdd)}
+.player .knob{position:absolute;top:50%;left:0;width:12px;height:12px;border-radius:50%;
+ background:#fff;border:2px solid #5b8def;transform:translate(-50%,-50%);
+ box-shadow:0 1px 3px rgba(16,24,40,.25);opacity:0;transition:opacity .12s}
+.player:hover .knob,.player.seeking .knob{opacity:1}
+.player .time{flex:0 0 auto;font-variant-numeric:tabular-nums;font-size:12.5px;
+ color:#77838f;min-width:38px;text-align:right}
+/* transcript + script */
+.transcript p,.script p{margin:0;font-size:14.2px;color:#2b3542}
+.tag{display:inline-block;padding:0 6px;margin:0 1px;border-radius:6px;font-size:12.5px;
+ font-weight:600;color:#6d28d9;background:#f1eafe;border:1px solid #e2d6fb;
+ font-family:ui-monospace,SFMono-Regular,Menlo,monospace;vertical-align:1px}
+.script{border:1px solid #e6e9ee;background:#fcfcfd;border-radius:10px;padding:12px 14px}
+.script-head{font-size:12.5px;font-weight:680;color:#5d6a7a;margin-bottom:7px}
+.emo-inline{display:inline-block;padding:0 8px;margin-right:6px;border-radius:6px;
+ font-size:12.5px;font-weight:730;color:var(--emo-fg);background:var(--emo-bg);
+ border:1px solid var(--emo-line);vertical-align:1px}
+.case-foot{padding:11px 22px 14px;border-top:1px solid #eef1f5;background:#fcfcfd;
+ font-size:12px;color:#8b97a6}
+.case-foot code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+ background:#eef1f5;border-radius:4px;padding:1px 5px;color:#55606d}
+/* footer */
+.site-foot{padding:26px 0 60px;text-align:center;color:#8b97a6;font-size:12.5px;
+ border-top:1px solid #e6e9ee;margin-top:26px}
+@media (max-width:620px){
+ .hero{padding:56px 0 34px}.hero h1{font-size:23px}
+ .audio-row{flex-wrap:wrap;gap:8px}.audio-row .nm{min-width:0;width:100%}
+ .block,.case-head,.case-foot{padding-left:15px;padding-right:15px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>VoxEmpathy: Conveying Empathy Through Paralinguistic Expression in Spoken Dialogue</h1>
+    <div class="rule"></div>
+    <p class="authors">Xuan Luo, Liangyu Lin, Dehua Tao, Libo Zhao, Lanqing Hong,
+      Geng Tu, Ruifeng Xu, Jing Li</p>
+    <p class="venue">Audio samples</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 class="sec-title">Audio Samples</h2>
+  <p class="sec-sub">Each card is one dialogue. Given the situation and the user's spoken
+    turn, <b>VoxThinker</b> writes an empathic reply and decides the emotion it should be
+    delivered in; <b>VoxTalker</b> then speaks that reply, rendering the emotion and the
+    paralinguistic tags (sighs, breaths, laughter) as actual sound.</p>
+
+    <article class="case" style="--emo-fg:#b3124f;--emo-bg:#ffe4ee;--emo-line:rgba(179,18,79,.22)">
+      <div class="case-head">
+        <span class="case-no">Case 1</span>
+        <span class="case-cap">A neighbor blocks the driveway</span>
+        <span class="emo-pill">Emotion: caring</span>
+      </div>
+
+      <div class="block input">
+        <div class="block-label">Input</div>
+        <div class="ctx"><span class="lab">Context</span><p>A woman is about to tell you about an encounter with a man who pulled into her driveway and stayed there until she came outside.</p></div>
+        <div class="audio-row">
+          <span class="nm">🎤 User Audio</span>
+          <div class="player" data-src="audio/case1_user.mp3"><button class="pp" type="button" aria-label="Play user audio"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:19</span></div>
+        </div>
+        <div class="transcript"><span class="lab">📝 Transcript</span>
+          <p>This guy pulled halfway into my driveway and just kept honking until I came outside. I swear, it felt like fifty times. And the whole time he was sitting there smoking, flicking ashes all over the place. I was so fed up by the time I got out there.</p></div>
+      </div>
+
+      <div class="block output">
+        <div class="block-label">Output</div>
+        <div class="script">
+          <div class="script-head">🧠 VoxThinker Script</div>
+          <p><span class="emo-inline">caring</span><span class="tag">[uh-huh]</span> Fifty times? <span class="tag">[breath]</span> I’d be fed up too. <span class="tag">[hmm]</span> And he was sitting there smoking while he waited for you to come out? <span class="tag">[um]</span> That’s really frustrating. <span class="tag">[erm]</span> Did he say anything when you got outside?</p>
+        </div>
+        <div class="audio-row">
+          <span class="nm">🔊 VoxTalker Audio</span>
+          <div class="player" data-src="audio/case1_reply.mp3"><button class="pp" type="button" aria-label="Play system reply"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:17</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="case" style="--emo-fg:#b3124f;--emo-bg:#ffe4ee;--emo-line:rgba(179,18,79,.22)">
+      <div class="case-head">
+        <span class="case-no">Case 2</span>
+        <span class="case-cap">A maintenance visit never happens</span>
+        <span class="emo-pill">Emotion: caring</span>
+      </div>
+
+      <div class="block input">
+        <div class="block-label">Input</div>
+        <div class="ctx"><span class="lab">Context</span><p>A woman is about to tell you about a maintenance appointment she has been waiting for all day.</p></div>
+        <div class="audio-row">
+          <span class="nm">🎤 User Audio</span>
+          <div class="player" data-src="audio/case2_user.mp3"><button class="pp" type="button" aria-label="Play user audio"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:14</span></div>
+        </div>
+        <div class="transcript"><span class="lab">📝 Transcript</span>
+          <p>I&#x27;ve been stuck here all day waiting for the maintenance guy. They promised he&#x27;d show up today, within a three-hour window, and now that window&#x27;s gone. At this point, I don&#x27;t think he&#x27;s coming at all. Great way to spend a whole day.</p></div>
+      </div>
+
+      <div class="block output">
+        <div class="block-label">Output</div>
+        <div class="script">
+          <div class="script-head">🧠 VoxThinker Script</div>
+          <p><span class="emo-inline">caring</span><span class="tag">[uh-huh]</span> Oh, that&#x27;s so frustrating. <span class="tag">[sigh]</span> You were promised a three-hour window, and now it&#x27;s gone. <span class="tag">[breath]</span> I&#x27;d be fed up too. <span class="tag">[hmm]</span> Have you been able to reach the maintenance company to check on him? <span class="tag">[erm]</span> If you haven&#x27;t, you could give them a call and ask what&#x27;s going on. <span class="tag">[hum]</span> I hope he shows up soon.</p>
+        </div>
+        <div class="audio-row">
+          <span class="nm">🔊 VoxTalker Audio</span>
+          <div class="player" data-src="audio/case2_reply.mp3"><button class="pp" type="button" aria-label="Play system reply"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:24</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="case" style="--emo-fg:#b3124f;--emo-bg:#ffe4ee;--emo-line:rgba(179,18,79,.22)">
+      <div class="case-head">
+        <span class="case-no">Case 3</span>
+        <span class="case-cap">A dog’s illness, and relief</span>
+        <span class="emo-pill">Emotion: caring</span>
+      </div>
+
+      <div class="block input">
+        <div class="block-label">Input</div>
+        <div class="ctx"><span class="lab">Context</span><p>A woman is about to tell you about a time her dog became seriously ill and how she handled his care.</p></div>
+        <div class="audio-row">
+          <span class="nm">🎤 User Audio</span>
+          <div class="player" data-src="audio/case3_user.mp3"><button class="pp" type="button" aria-label="Play user audio"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:21</span></div>
+        </div>
+        <div class="transcript"><span class="lab">📝 Transcript</span>
+          <p>My dog got really sick once, and I was scared I might lose him. I kept wondering if we were doing enough, but I decided to trust my vet and follow his advice. Looking back, I&#x27;m so glad I did. My dog pulled through, and he&#x27;s still healthy today.</p></div>
+      </div>
+
+      <div class="block output">
+        <div class="block-label">Output</div>
+        <div class="script">
+          <div class="script-head">🧠 VoxThinker Script</div>
+          <p><span class="emo-inline">caring</span><span class="tag">[uh-huh]</span> Oh, I&#x27;m so glad he pulled through. <span class="tag">[breath]</span> That must have been such a scary time, wondering whether you were doing enough. <span class="tag">[hmm]</span> I can hear how relieved you are now, and how much you love him. <span class="tag">[chuckle]</span> He&#x27;s still healthy today! <span class="tag">[laugh]</span> That&#x27;s wonderful.</p>
+        </div>
+        <div class="audio-row">
+          <span class="nm">🔊 VoxTalker Audio</span>
+          <div class="player" data-src="audio/case3_reply.mp3"><button class="pp" type="button" aria-label="Play system reply"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:21</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="case" style="--emo-fg:#a34600;--emo-bg:#ffe8d5;--emo-line:rgba(163,70,0,.22)">
+      <div class="case-head">
+        <span class="case-no">Case 4</span>
+        <span class="case-cap">A job offer after months of searching</span>
+        <span class="emo-pill">Emotion: excited</span>
+      </div>
+
+      <div class="block input">
+        <div class="block-label">Input</div>
+        <div class="ctx"><span class="lab">Context</span><p>After a difficult stretch of job hunting and a phone interview, a woman is about to share an update with you about the job.</p></div>
+        <div class="audio-row">
+          <span class="nm">🎤 User Audio</span>
+          <div class="player" data-src="audio/case4_user.mp3"><button class="pp" type="button" aria-label="Play user audio"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:20</span></div>
+        </div>
+        <div class="transcript"><span class="lab">📝 Transcript</span>
+          <p>I got the job after the phone interview! I&#x27;d been through so much trying to find work that I was really happy when they offered it to me. And the work itself was kind of interesting— I had to use an app on my phone to get things done every day. It took a little getting used to.</p></div>
+      </div>
+
+      <div class="block output">
+        <div class="block-label">Output</div>
+        <div class="script">
+          <div class="script-head">🧠 VoxThinker Script</div>
+          <p><span class="emo-inline">excited</span><span class="tag">[gasp]</span> You got the job! <span class="tag">[laugh]</span> I&#x27;m so happy for you. After all that job hunting and the phone interview, that offer must have felt incredible. <span class="tag">[breath]</span> And <span class="tag">[uh]</span> it sounds like the work was interesting, even with the app on your phone every day. <span class="tag">[exhale]</span> I can see why you&#x27;re excited. How are you feeling about it now?</p>
+        </div>
+        <div class="audio-row">
+          <span class="nm">🔊 VoxTalker Audio</span>
+          <div class="player" data-src="audio/case4_reply.mp3"><button class="pp" type="button" aria-label="Play system reply"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:21</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="case" style="--emo-fg:#b3124f;--emo-bg:#ffe4ee;--emo-line:rgba(179,18,79,.22)">
+      <div class="case-head">
+        <span class="case-no">Case 5</span>
+        <span class="case-cap">A fall on black ice</span>
+        <span class="emo-pill">Emotion: caring</span>
+      </div>
+
+      <div class="block input">
+        <div class="block-label">Input</div>
+        <div class="ctx"><span class="lab">Context</span><p>A woman is about to tell you about something that happened on her way into work.</p></div>
+        <div class="audio-row">
+          <span class="nm">🎤 User Audio</span>
+          <div class="player" data-src="audio/case5_user.mp3"><button class="pp" type="button" aria-label="Play user audio"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:14</span></div>
+        </div>
+        <div class="transcript"><span class="lab">📝 Transcript</span>
+          <p>I was walking into work and I hit a patch of black ice. My feet just went out from under me. It happened so fast—I didn&#x27;t even see the ice.</p></div>
+      </div>
+
+      <div class="block output">
+        <div class="block-label">Output</div>
+        <div class="script">
+          <div class="script-head">🧠 VoxThinker Script</div>
+          <p><span class="emo-inline">caring</span><span class="tag">[gasp]</span> Oh no, that sounds scary. <span class="tag">[uh-huh]</span> You didn&#x27;t see the ice, and your feet went out from under you before you knew what was happening. <span class="tag">[hmm]</span> Are you okay? Did you fall, or did you manage to stop yourself?</p>
+        </div>
+        <div class="audio-row">
+          <span class="nm">🔊 VoxTalker Audio</span>
+          <div class="player" data-src="audio/case5_reply.mp3"><button class="pp" type="button" aria-label="Play system reply"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:18</span></div>
+        </div>
+      </div>
+    </article>
+    <article class="case" style="--emo-fg:#a34600;--emo-bg:#ffe8d5;--emo-line:rgba(163,70,0,.22)">
+      <div class="case-head">
+        <span class="case-no">Case 6</span>
+        <span class="case-cap">Ready for a math test</span>
+        <span class="emo-pill">Emotion: excited</span>
+      </div>
+
+      <div class="block input">
+        <div class="block-label">Input</div>
+        <div class="ctx"><span class="lab">Context</span><p>A student is about to share how she feels ahead of a math test she has spent weeks preparing for.</p></div>
+        <div class="audio-row">
+          <span class="nm">🎤 User Audio</span>
+          <div class="player" data-src="audio/case6_user.mp3"><button class="pp" type="button" aria-label="Play user audio"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:15</span></div>
+        </div>
+        <div class="transcript"><span class="lab">📝 Transcript</span>
+          <p>I’ve been studying for this math test for weeks, and I finally feel ready. I got through the practice problems without panicking this time. I never thought I’d say that about math, but I think I can do this.</p></div>
+      </div>
+
+      <div class="block output">
+        <div class="block-label">Output</div>
+        <div class="script">
+          <div class="script-head">🧠 VoxThinker Script</div>
+          <p><span class="emo-inline">excited</span><span class="tag">[ah]</span> You did it! <span class="tag">[chuckle]</span> After weeks of practice, you got through the problems without panicking. <span class="tag">[breath]</span> That’s a real win, and I can hear how ready you feel. <span class="tag">[exhale]</span> Take a moment to enjoy that before the test. You’ve earned this confidence.</p>
+        </div>
+        <div class="audio-row">
+          <span class="nm">🔊 VoxTalker Audio</span>
+          <div class="player" data-src="audio/case6_reply.mp3"><button class="pp" type="button" aria-label="Play system reply"><span class="ico-play">▶</span></button><div class="track" role="slider" aria-label="Seek" tabindex="0"><div class="fill"></div><div class="knob"></div></div><span class="time">0:17</span></div>
+        </div>
+      </div>
+    </article>
+</main>
+
+<footer class="site-foot wrap">
+  Audio is 64 kbps mono MP3. Tags in the script are the paralinguistic events
+  VoxTalker performs; the leading emotion label is the instruction it conditions on.
+</footer>
+
+<script>
+(function(){
+  var players = [].slice.call(document.querySelectorAll('.player'));
+  var current = null;
+
+  function fmt(t){
+    if(!isFinite(t) || t < 0) t = 0;
+    var s = Math.floor(t + 1e-6);
+    return Math.floor(s/60) + ':' + ('0' + (s%60)).slice(-2);
+  }
+
+  function stop(p){
+    if(p.audio){ p.audio.pause(); }
+    p.el.classList.remove('playing');
+    p.el.querySelector('.ico-play').textContent = '\u25B6';
+    if(current === p) current = null;
+  }
+
+  players.forEach(function(el){
+    var p = {el: el, audio: null, seeking: false};
+    var btn = el.querySelector('.pp');
+    var track = el.querySelector('.track');
+    var fill = el.querySelector('.fill');
+    var knob = el.querySelector('.knob');
+    var time = el.querySelector('.time');
+
+    function load(){
+      if(p.audio) return p.audio;
+      var a = new Audio(el.dataset.src);
+      a.preload = 'metadata';
+      a.addEventListener('loadedmetadata', function(){
+        if(isFinite(a.duration)) time.textContent = fmt(a.duration);
+      });
+      a.addEventListener('timeupdate', function(){
+        var d = a.duration || 0;
+        var r = d ? a.currentTime / d : 0;
+        fill.style.width = (r*100) + '%';
+        knob.style.left = (r*100) + '%';
+        time.textContent = fmt(a.currentTime);
+      });
+      a.addEventListener('ended', function(){
+        fill.style.width = '0';
+        knob.style.left = '0';
+        time.textContent = fmt(a.duration || 0);
+        stop(p);
+      });
+      a.addEventListener('pause', function(){
+        if(!a.ended){ el.classList.remove('playing');
+          el.querySelector('.ico-play').textContent = '\u25B6'; }
+      });
+      a.addEventListener('play', function(){
+        el.classList.add('playing');
+        el.querySelector('.ico-play').textContent = '\u2016';
+      });
+      p.audio = a;
+      return a;
+    }
+
+    btn.addEventListener('click', function(){
+      var a = load();
+      if(!a.paused){ a.pause(); return; }
+      if(current && current !== p) stop(current);
+      current = p;
+      var pr = a.play();
+      if(pr && pr.catch){ pr.catch(function(){}); }
+    });
+
+    function seek(ev){
+      var a = load();
+      var rect = track.getBoundingClientRect();
+      var x = (ev.touches ? ev.touches[0].clientX : ev.clientX) - rect.left;
+      var r = Math.min(1, Math.max(0, x / rect.width));
+      if(isFinite(a.duration)) a.currentTime = r * a.duration;
+    }
+    track.addEventListener('mousedown', function(ev){
+      el.classList.add('seeking'); seek(ev);
+      function mv(e){ seek(e); }
+      function up(){
+        el.classList.remove('seeking');
+        document.removeEventListener('mousemove', mv);
+        document.removeEventListener('mouseup', up);
+      }
+      document.addEventListener('mousemove', mv);
+      document.addEventListener('mouseup', up);
+    });
+    track.addEventListener('touchstart', function(ev){
+      seek(ev); ev.preventDefault();
+    }, {passive:false});
+  });
+})();
+</script>
+</body>
+</html>
