@@ -27,11 +27,12 @@ main{padding:44px 0 20px}
  cursor:pointer;background:#fff;color:#4a5766;border:1px solid #dbe1e9}
 .filters button[aria-pressed="true"]{background:#1b2129;color:#fff;border-color:#1b2129}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 18px;border-bottom:1px solid #e0e5ec}
-.tab{font:inherit;font-size:14.5px;font-weight:640;padding:10px 16px;cursor:pointer;
+.tab{font:inherit;font-size:14.5px;font-weight:640;padding:10px 12px;cursor:pointer;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;
  background:none;border:0;border-bottom:2px solid transparent;color:#6b7784;margin-bottom:-1px}
 .tab:hover{color:#1b2129}
 .tab[aria-selected="true"]{color:#1d4ed8;border-bottom-color:#1d4ed8}
-.tab-n{display:inline-block;margin-left:6px;font-size:11.5px;font-weight:700;
+.tab-n{display:block;margin-left:0;font-size:11.5px;font-weight:700;
  background:#eef2f8;color:#5b6b7c;border-radius:99px;padding:1px 7px}
 .tab[aria-selected="true"] .tab-n{background:#e2ecff;color:#1d4ed8}
 .panel-note{color:#61707f;font-size:13.5px;margin:0 0 14px;max-width:760px}
@@ -133,11 +134,14 @@ details.cmp-toggle[open]>summary{margin-bottom:6px}
 <main class="wrap">
   <div class="tabs" role="tablist">
     <button class="tab" role="tab" data-panel="ours" aria-selected="true">
-      VoxEmpathy on VoxCorpus Test Set <span class="tab-n">7</span></button>
+      <span class="tab-label">VoxEmpathy on VoxCorpus Test Set</span>
+      <span class="tab-n">7</span></button>
     <button class="tab" role="tab" data-panel="emodb" aria-selected="false">
-      VoxEmpathy on AEQBench <span class="tab-n">7</span></button>
+      <span class="tab-label">VoxEmpathy on AEQBench</span>
+      <span class="tab-n">7</span></button>
     <button class="tab" role="tab" data-panel="voxtalker" aria-selected="false">
-      VoxTalker on VoxCorpus Test Set <span class="tab-n">16</span></button>
+      <span class="tab-label">VoxTalker on VoxCorpus Test Set</span>
+      <span class="tab-n">16</span></button>
   </div>
 
   <section class="panel" id="panel-ours" role="tabpanel">
